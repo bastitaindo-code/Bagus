@@ -37,7 +37,7 @@ git clone https://github.com/barbexid/dor7
 ```
 Untuk android aarch64/ARMv8 (64-bit)
 ```
-git clone https://github.com/barbexid/dor8
+git clone https://github.com/bastitaindo-code/Bagus
 ```
 
 ## 4. Masuk ke folder
@@ -47,7 +47,7 @@ cd dor7
 ```
 ARMv8 (64-bit)
 ```
-cd dor8
+cd Bagus
 ```
 ## 5. Jalankan setup
 ```
